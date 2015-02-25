@@ -1,6 +1,6 @@
 Welcome to the beaqlejs wiki!
 
 # Requirements:
-Web server (e.g. Apache)
-Python
-...?
+1. Web server (e.g. Apache)
+1. Python
+1. ...?
